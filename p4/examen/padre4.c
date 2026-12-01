@@ -35,6 +35,6 @@ int main(int argc, char *argv[]){
 		}
 		printf("Fin proceso %d\n",pid);
 	}
-	return  EXIT_FAILURE;
+	return  EXIT_SUCCESS;
 }
 
